@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798574935055,
+      "tag": "0000_football_public_directory",
+      "breakpoints": true
+    }
+  ]
+}

@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## App architecture
+- Use TanStack Start file routes with shared football UI under src/components/football, and server functions under src/lib; the platform deployment requires this structure.
+- Public football data lives in Lovable Cloud and is read under public RLS; visitors do not log in or write player data.
